@@ -1,18 +1,5 @@
-# Noctalia desktop shell: integrated bar, control center, notifications,
-# clipboard, wallpaper engine, nightlight, idle daemon, and lockscreen.
-# Themes itself from the system Catppuccin palette and uses Stylix wallpaper.
 {
-  inputs,
-  ...
-}:
-{
-  flake-file.inputs = {
-    noctalia.url = "github:noctalia-dev/noctalia";
-    noctalia.inputs.nixpkgs.follows = "nixpkgs";
-  };
-
   den.aspects.shell.noctalia.homeManager = { config, ... }: {
-    imports = [ inputs.noctalia.homeModules.default ];
     programs.noctalia = {
       enable = true;
       settings = {
@@ -122,12 +109,12 @@
             filename_pattern = "%s.png";
           };
         };
-        theme = {
-          builtin = "Catppuccin";
-          community_palette = "Oxocarbon";
-          source = "builtin";
-          wallpaper_scheme = "m3-content";
-        };
+        # theme = {
+        #   builtin = "Catppuccin";
+        #   community_palette = "Oxocarbon";
+        #   source = "builtin";
+        #   wallpaper_scheme = "m3-content";
+        # };
         wallpaper = {
           default.path = config.stylix.image;
         };

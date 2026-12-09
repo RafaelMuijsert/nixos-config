@@ -1,17 +1,20 @@
 {
-  den.aspects.wm.niri.homeManager.programs.niri.settings.input = {
-    keyboard = {
-      xkb = {
-        options = "caps:swapescape,grp:shifts_toggle";
-        layout = "us,us";
-        variant = ",intl";
+  den.aspects.wm.niri.homeManager = {
+    wayland.windowManager.niri.settings.input = {
+      keyboard = {
+        xkb = {
+          options = "caps:swapescape,grp:shifts_toggle";
+          layout = "us,us";
+          variant = ",intl";
+        };
+        repeat-delay = 200;
+        repeat-rate = 30;
       };
-      repeat-delay = 200;
-      repeat-rate = 30;
+      touchpad = {
+        natural-scroll = { };
+        dwt = { };
+      };
+      disable-power-key-handling = { };
     };
-    touchpad = {
-      dwt = true;
-    };
-    power-key-handling.enable = false;
   };
 }

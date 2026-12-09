@@ -1,15 +1,9 @@
 {
   den.aspects.wm.niri.homeManager = { pkgs, ... }: {
-    programs.niri.settings.spawn-at-startup = [
-      {
-        command = [ "noctalia" ];
-      }
-      {
-        command = [ "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1" ];
-      }
-      {
-        command = [ "${pkgs.signal-desktop}/bin/signal-desktop" ];
-      }
+    wayland.windowManager.niri.settings._children = [
+      { spawn-at-startup._args = [ "noctalia" ]; }
+      # { spawn-at-startup._args = [ "${pkgs.polkit_gnome}/libexec/polkit-gnome-authentication-agent-1" ]; }
+      { spawn-at-startup._args = [ "${pkgs.signal-desktop}/bin/signal-desktop" ]; }
     ];
   };
 }

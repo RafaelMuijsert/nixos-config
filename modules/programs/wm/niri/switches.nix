@@ -1,10 +1,12 @@
 {
-  den.aspects.wm.niri.homeManager.programs.niri.settings.switch-events = {
-    lid-close.action.spawn = [
-      "noctalia"
-      "msg"
-      "session"
-      "lock"
-    ];
+  den.aspects.wm.niri.homeManager = {
+    wayland.windowManager.niri.settings.switch-events = {
+      lid-close.spawn = [
+        "noctalia"
+        "msg"
+        "session"
+        "lock"
+      ];
+    };
   };
 }

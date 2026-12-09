@@ -1,7 +1,7 @@
 { inputs, lib, ... }:
 {
   flake-file.inputs = {
-    stylix.url = "github:danth/stylix/release-26.05";
+    stylix.url = "github:danth/stylix/release-26.11";
     stylix.inputs.nixpkgs.follows = "nixpkgs";
   };
   den.aspects.stylix = {
