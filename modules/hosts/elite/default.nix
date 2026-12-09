@@ -31,7 +31,9 @@ in
       documents.typst
       academia.symlink
     ];
-    nixos.virtualisation.virtualbox.host.enable = true;
-    nixos.users.extraGroups.vboxusers.members = [ "rafael" ];
+    nixos = {
+      virtualisation.virtualbox.host.enable = true;
+      users.extraGroups.vboxusers.members = [ "rafael" ];
+    };
   };
 }
