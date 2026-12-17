@@ -9,7 +9,7 @@ in
     includes = [ den.aspects.sops ];
     webServices.internal.${subdomain} = {
       host = config.infra-hostname;
-      port = port;
+      inherit port;
     };
     nixos = cfg: {
       sops.secrets.grafana-secret-key.owner = "grafana";

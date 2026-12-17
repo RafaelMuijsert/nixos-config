@@ -26,7 +26,7 @@ in
         };
       };
       kernelModules = [ "kvm-intel" ];
-      extraModulePackages = [ ];
+      plymouth.enable = true;
       supportedFilesystems = [ "nfs" ];
     };
 

@@ -6,6 +6,7 @@
           jupyter
           numpy
           ortools
+          polars
         ]
       ))
       pkgs-unstable.uv
